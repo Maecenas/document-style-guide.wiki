@@ -16,7 +16,7 @@
 
 **第9篇** [参考链接](https://github.com/Maecenas/document-style-guide/wiki/9-参考链接)
 
-**第0篇** [关于](https://github.com/Maecenas/document-style-guide/wiki/关于)
+[**关于**](https://github.com/Maecenas/document-style-guide/wiki/关于)
 
 在这里，你能看到：
 
