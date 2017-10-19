@@ -10,9 +10,16 @@
 
 **第6篇** [文档体系](https://github.com/Maecenas/document-style-guide/wiki/6-文档体系)
 
-**第7篇** [参考链接](https://github.com/Maecenas/document-style-guide/wiki/7-参考链接)
+**第7篇** [谁在这样做](https://github.com/Maecenas/document-style-guide/wiki/7-谁在这样做)
 
-**第8篇** [关于](https://github.com/Maecenas/document-style-guide/wiki/关于)
+**第8篇** [工具](https://github.com/Maecenas/document-style-guide/wiki/8-工具)
+
+**第9篇** [参考链接](https://github.com/Maecenas/document-style-guide/wiki/9-参考链接)
+
+**第0篇** [关于](https://github.com/Maecenas/document-style-guide/wiki/关于)
+
+在这里，你能看到：
+
 - 这份目录是什么
 - 我为什么要做这份目录
 - 版权说明
